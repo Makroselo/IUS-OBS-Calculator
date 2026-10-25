@@ -1,0 +1,78 @@
+<!DOCTYPE html>
+<html lang="tr">
+<head>
+    <meta charset="UTF-8">
+    <title>IUS-OBS Calculator Ayarları</title>
+    <style>
+        body {
+            width: 250px;
+            font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+            padding: 15px;
+            background-color: #f8f9fa;
+            color: #333;
+            margin: 0;
+        }
+        h3 {
+            margin-top: 0;
+            margin-bottom: 15px;
+            font-size: 16px;
+            color: #2c3e50;
+            border-bottom: 1px solid #ccc;
+            padding-bottom: 5px;
+        }
+        .ayar-satiri {
+            margin-bottom: 15px;
+            display: flex;
+            align-items: center;
+            justify-content: space-between;
+        }
+        label {
+            font-size: 13px;
+            font-weight: 500;
+        }
+        select {
+            padding: 4px 8px;
+            font-size: 13px;
+            border: 1px solid #ccc;
+            border-radius: 4px;
+            background-color: white;
+            cursor: pointer;
+            outline: none;
+        }
+        input[type="checkbox"] {
+            cursor: pointer;
+            width: 16px;
+            height: 16px;
+        }
+    </style>
+</head>
+<body>
+
+    <h3 id="baslik">Ayarlar</h3>
+
+    <div class="ayar-satiri">
+        <label id="lblDetay">Detay düzeyi:</label>
+        <select id="detaySecim">
+            <option value="Full">Full</option>
+            <option value="Normal">Normal</option>
+            <option value="Minimal">Minimal</option>
+        </select>
+    </div>
+
+    <div class="ayar-satiri">
+        <label id="lblDil">Dil:</label>
+        <select id="dilSecim">
+            <option value="tr">Türkçe</option>
+            <option value="en">English</option>
+            <option value="bs">Bosanski</option>
+        </select>
+    </div>
+
+    <div class="ayar-satiri" style="margin-bottom: 5px;">
+        <label id="lblSonDonem">Sadece son dönemi göster:</label>
+        <input type="checkbox" id="sonDonemCheck" checked>
+    </div>
+
+    <script src="popup.js"></script>
+</body>
+</html>
